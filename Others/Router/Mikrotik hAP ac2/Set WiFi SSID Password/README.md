@@ -1,6 +1,6 @@
 ## How to Enable Your Wi-Fi Password
 
-1. In the Security Profiles tab (Under Wireless), double-click the row named default.
+1. In the Security Profiles tab (under Wireless), double-click the row named default.
 2. Change Mode from none to dynamic keys.
 3. Under Authentication Types, check only WPA2 PSK (leave WPA PSK unchecked).
 4. Under Unicast Ciphers, check only aes ccm (leave tkip unchecked).
