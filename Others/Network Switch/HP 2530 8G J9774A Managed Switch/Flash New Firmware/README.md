@@ -26,7 +26,7 @@ The HP/Aruba 2530-8G PoE+ (J9774A) uses the YA firmware branch (AOS-Switch / AOS
     <img width="1617" height="521" alt="image" src="https://github.com/user-attachments/assets/68d7d90c-e6e9-430a-949e-063258ceab77" />
   </li>
   <li>
-    It will then ask if you want to update the selected image—click Yes
+    It will then ask if you want to update the selected image, click Yes
       <br>
     <img width="591" height="200" alt="image" src="https://github.com/user-attachments/assets/c183ad4f-bed7-4498-9761-f31156564ed3" />
   </li>
