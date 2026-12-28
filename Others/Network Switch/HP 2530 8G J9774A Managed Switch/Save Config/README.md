@@ -1,4 +1,4 @@
-# HP 2530 8G J9774A Managed Switch Save Config
+# Save Config
 
 <h2>Steps</h2>
 <ul>
