@@ -1,8 +1,9 @@
 # Flash Firmware
 
-The HP/Aruba 2530-8G PoE+ (J9774A) uses the YA firmware branch (AOS-Switch / AOS-S), with 16.11.x as the active Long-Support Release (LSR) train. Official downloads live on the HPE Networking Support Portal (and documentation/manuals on the HPE Aruba Networking 2530 Switch Series Product Support page).
+The HP/Aruba 2530-8G PoE+ (J9774A) uses the YA firmware branch (AOS-Switch / AOS-S), with 16.11.x as the active Long-Support Release (LSR) train. Official downloads can be found on the <a href="https://networkingsupport.hpe.com/"> HPE Networking Support Portal</a> and documentation/manuals on the <a href="https://support.hpe.com/connect/s/product?language=en_US&kmpmoid=5333803&tab=manuals">HPE Aruba Networking 2530 Switch Series Product Support page</a>).
 
 <h2>Steps</h2>
+<ol>
   <li>
     Back up first: Export/save your running and startup configs before touching firmware
       <img width="1615" height="672" alt="Screenshot 2026-11-19 174328" src="https://github.com/user-attachments/assets/e4dadd3c-022d-4adb-8075-55a747b09a9a"/>
@@ -29,6 +30,7 @@ The HP/Aruba 2530-8G PoE+ (J9774A) uses the YA firmware branch (AOS-Switch / AOS
     After rebooting, head to System > Status and verify in Software Versions if it was successfully updated
       <img width="942" height="886" alt="Screenshot 2026-12-28 193533" src="https://github.com/user-attachments/assets/eda86a6e-7a11-44ac-9812-991b76ccda64" />
   </li>
+<ol>
 
 <h2>References</h2>
 <ul>
