@@ -3,26 +3,26 @@
 The HP/Aruba 2530-8G PoE+ (J9774A) uses the YA firmware branch (AOS-Switch / AOS-S), with 16.11.x as the active Long-Support Release (LSR) train. Official downloads live on the HPE Networking Support Portal (and documentation/manuals on the HPE Aruba Networking 2530 Switch Series Product Support page).
 
 <h2>Steps</h2>
-<ul>
+<ol>
   <li>
-    Method 1: Use the Modern Web UI
-      <ol>
-        <li>Return to the Modern Web UI: Refresh the page or navigate back to the switch's IP address.</li>
-        <li>Expand Configurations: Look at the bottom of the dark gray sidebar on the left and click Configurations (right below Security).</li>
-        <li>Click Configuration Management / Backup: Open the submenu item that appears underneath Configurations.</li>
-        <img width="1615" height="672" alt="Screenshot 2026-11-19 174328" src="https://github.com/user-attachments/assets/e4dadd3c-022d-4adb-8075-55a747b09a9a"/>
-      </ol>
+    Back up first: Export/save your running and startup configs before touching firmware
+      <img width="1615" height="672" alt="Screenshot 2026-11-19 174328" src="https://github.com/user-attachments/assets/e4dadd3c-022d-4adb-8075-55a747b09a9a"/>
   </li>
   <li>
-    Method 2: Export via CLI 
-    <p>If the web interface refuses to download the file, connect to the switch via SSH or a console cable (using PuTTY, Tera Term, or Terminal):</p>
-      <ol>
-        <li>Turn off page breaks: <pre><code>no page</code></pre></li>
-        <li>Display the full configuration: <pre><code>show running-config</code></pre></li>
-        <li>Save the text: Highlight everything from <pre><code>; J9774A Configuration Editor;</code></pre> down to the last line, copy it, and paste it into Notepad or any text editor. Save the file as <pre><code>switch-config.cfg</code></pre></li>
-      </ol>
+    In the HPE Networking Support Portal, type your network switch model (In my case, it's the J9774a)
+      <img width="961" height="163" alt="image" src="https://github.com/user-attachments/assets/d4ffc38c-a1ec-48e4-920d-1f0941015845" />
+      <img width="1722" height="902" alt="image" src="https://github.com/user-attachments/assets/ead442b0-697c-4fd1-ab4d-36edb6cd4c3b" />
   </li>
-</ul>
+  <li>
+    Find the <code>.swi</code> image that you wish to flash
+      <img width="1087" height="289" alt="image" src="https://github.com/user-attachments/assets/3b156e1f-97d7-4714-96ed-ca91e5325bdb" />
+  </li>
+  <li>
+    Go to Systems > Firmware Update 
+      <img width="1617" height="521" alt="image" src="https://github.com/user-attachments/assets/68d7d90c-e6e9-430a-949e-063258ceab77" />
+
+  </li>
+</ol>
 
 <h2>References</h2>
 <ul>
